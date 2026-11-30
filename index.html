@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chủ Tịch Hồ Chí Minh - Cuộc Đời Và Sự Nghiệp</title>
+    <!-- Font chữ tiếng Việt trang trọng -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-red: #8B1E1E;
+            --dark-red: #5E1111;
+            --accent-gold: #C59B27;
+            --light-gold: #F5E6B8;
+            --bg-cream: #FAF7F2;
+            --bg-paper: #FFFDF9;
+            --text-dark: #222222;
+            --text-muted: #555555;
+            --border-color: #E2D6C1;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            background-color: var(--bg-cream);
+            color: var(--text-dark);
+            line-height: 1.7;
+        }
+
+        h1, h2, h3, .serif-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* --- THANH ĐIỀU HƯỚNG (HEADER) --- */
+        header {
+            background-color: var(--dark-red);
+            color: #fff;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
+            border-bottom: 2px solid var(--accent-gold);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0.9rem 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--light-gold);
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .brand span.star {
+            color: #FFD700;
+            font-size: 1.4rem;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 22px;
+        }
+
+        nav a {
+            color: #f8f1e5;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            padding: 6px 4px;
+            border-bottom: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover, nav a.active {
+            color: #FFD700;
+            border-bottom-color: #FFD700;
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: 1px solid var(--accent-gold);
+            color: var(--light-gold);
+            font-size: 1.3rem;
+            padding: 4px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        /* --- 1. TRANG CHỦ (HERO BANNER) --- */
+        .hero {
+            background: radial-gradient(circle at center, #9E2323 0%, #560E0E 100%);
+            color: #fff;
+            text-align: center;
+            padding: 100px 20px 90px;
+            position: relative;
+            border-bottom: 4px solid var(--accent-gold);
+        }
+
+        .hero-badge {
+            display: inline-block;
+            border: 1px solid var(--accent-gold);
+            color: var(--light-gold);
+            padding: 5px 18px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            background: rgba(0, 0, 0, 0.2);
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            color: #FFD700;
+            margin-bottom: 10px;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.4);
+        }
+
+        .hero .years {
+            font-size: 1.3rem;
+            color: var(--light-gold);
+            letter-spacing: 3px;
+            margin-bottom: 25px;
+            font-weight: 500;
+        }
+
+        .hero blockquote {
+            max-width: 750px;
+            margin: 0 auto 35px;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.45rem;
+            color: #fff;
+            padding: 20px 30px;
+            border-left: 3px solid var(--accent-gold);
+            border-right: 3px solid var(--accent-gold);
+            background: rgba(0, 0, 0, 0.18);
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 14px;
+            flex-wrap: wrap;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .btn-primary {
+            background-color: var(--accent-gold);
+            color: #2b0909;
+            padding: 12px 24px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            border: 1.5px solid var(--accent-gold);
+            transition: all 0.3s;
+        }
+
+        .btn-primary:hover {
+            background-color: #e5b83b;
+            border-color: #e5b83b;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            border: 1.5px solid var(--light-gold);
+            color: var(--light-gold);
+            padding: 12px 24px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.3s;
+        }
+
+        .btn-outline:hover {
+            background-color: rgba(255, 255, 255, 0.14);
+            color: #FFD700;
+            border-color: #FFD700;
+            transform: translateY(-2px);
+        }
+
+        /* --- CẤU TRÚC CHUNG CÁC PHẦN --- */
+        section {
+            padding: 80px 20px;
+        }
+
+        .section-alt {
+            background-color: var(--bg-paper);
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-header h2 {
+            font-size: 2.3rem;
+            color: var(--primary-red);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .section-header .divider {
+            width: 80px;
+            height: 3px;
+            background-color: var(--accent-gold);
+            margin: 0 auto 15px;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            max-width: 680px;
+            margin: 0 auto;
+            font-size: 1.05rem;
+        }
+
+        /* --- 2. TIỂU SỬ CỦA NGƯỜI --- */
+        .bio-grid {
+            display: grid;
+            grid-template-columns: 340px 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .bio-card {
+            background: #fff;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .portrait-box {
+            width: 100%;
+            height: 360px;
+            background: linear-gradient(145deg, #e8dec8, #d5c5a3);
+            border: 2px solid var(--accent-gold);
+            border-radius: 6px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            color: #5c4b28;
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+
+        .portrait-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .bio-info-list {
+            list-style: none;
+            font-size: 0.92rem;
+        }
+
+        .bio-info-list li {
+            padding: 8px 0;
+            border-bottom: 1px dashed var(--border-color);
+        }
+
+        .bio-info-list li:last-child {
+            border-bottom: none;
+        }
+
+        .bio-info-list strong {
+            color: var(--primary-red);
+            display: inline-block;
+            width: 115px;
+        }
+
+        .bio-content h3 {
+            font-size: 1.65rem;
+            color: var(--dark-red);
+            margin-bottom: 15px;
+        }
+
+        .bio-content p {
+            margin-bottom: 16px;
+            text-align: justify;
+            font-size: 1.02rem;
+        }
+
+        .bio-highlights {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .highlight-box {
+            background: #fff;
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--primary-red);
+            padding: 15px;
+            border-radius: 4px;
+        }
+
+        .highlight-box strong {
+            display: block;
+            font-size: 1.2rem;
+            color: var(--primary-red);
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* --- 3. THEO CHÂN BÁC (DÒNG THỜI GIAN SỰ NGHIỆP) --- */
+        .timeline {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+            padding-left: 35px;
+            border-left: 3px solid var(--accent-gold);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 35px;
+            background: #fff;
+            padding: 24px 28px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -45px;
+            top: 26px;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background-color: var(--primary-red);
+            border: 3px solid var(--accent-gold);
+        }
+
+        .timeline-period {
+            display: inline-block;
+            background-color: var(--primary-red);
+            color: #fff;
+            font-size: 0.85rem;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+
+        .timeline-item h3 {
+            font-size: 1.35rem;
+            color: var(--dark-red);
+            margin-bottom: 10px;
+        }
+
+        .timeline-item p {
+            color: #333;
+            font-size: 0.98rem;
+        }
+
+        /* --- 4. NHỚ LỜI DI CHÚC (BÚT TÍCH & HÌNH ẢNH) --- */
+        .testament-box {
+            background: #FDF8EC;
+            border: 2px solid var(--accent-gold);
+            border-radius: 10px;
+            padding: 35px 40px;
+            margin-bottom: 45px;
+            position: relative;
+            box-shadow: 0 6px 20px rgba(139, 30, 30, 0.06);
+        }
+
+        .testament-box h3 {
+            color: var(--primary-red);
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .testament-quote {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.15rem;
+            color: #3a2618;
+            line-height: 1.85;
+            text-align: justify;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .gallery-card {
+            background: #fff;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+
+        .gallery-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-gold);
+        }
+
+        .gallery-img-placeholder {
+            height: 200px;
+            background: linear-gradient(135deg, #e7dcc6, #d4c3a1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+            text-align: center;
+            color: #5c4928;
+            font-size: 0.9rem;
+            border-bottom: 1px solid var(--border-color);
+            overflow: hidden;
+        }
+
+        .gallery-img-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .gallery-caption {
+            padding: 16px;
+        }
+
+        .gallery-caption h4 {
+            color: var(--primary-red);
+            font-size: 1.05rem;
+            margin-bottom: 6px;
+        }
+
+        .gallery-caption p {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+        }
+
+        /* --- 5. SỰ NGHIỆP SÁNG TÁC --- */
+        .works-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 28px;
+        }
+
+        .work-card {
+            background: #fff;
+            border: 1px solid var(--border-color);
+            border-top: 4px solid var(--primary-red);
+            border-radius: 8px;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+            transition: transform 0.3s;
+        }
+
+        .work-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .work-meta {
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: var(--accent-gold);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+
+        .work-card h3 {
+            font-size: 1.4rem;
+            color: var(--dark-red);
+            margin-bottom: 12px;
+        }
+
+        .work-card p {
+            font-size: 0.95rem;
+            color: #444;
+            margin-bottom: 20px;
+        }
+
+        .btn-read {
+            align-self: flex-start;
+            background-color: transparent;
+            border: 1.5px solid var(--primary-red);
+            color: var(--primary-red);
+            padding: 7px 16px;
+            border-radius: 4px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s;
+        }
+
+        .btn-read:hover {
+            background-color: var(--primary-red);
+            color: #fff;
+        }
+
+        /* --- MODAL ĐỌC TRÍCH ĐOẠN --- */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.65);
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .modal-content {
+            background-color: var(--bg-paper);
+            border: 2px solid var(--accent-gold);
+            border-radius: 8px;
+            max-width: 650px;
+            width: 100%;
+            padding: 30px;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            animation: fadeIn 0.25s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 1.6rem;
+            color: var(--text-muted);
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
+
+        .close-btn:hover {
+            color: var(--primary-red);
+        }
+
+        .modal-content h3 {
+            color: var(--primary-red);
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+            padding-right: 25px;
+        }
+
+        .modal-body {
+            font-size: 1rem;
+            color: #222;
+            white-space: pre-line;
+            background: #FDF8EC;
+            padding: 18px;
+            border-left: 3px solid var(--accent-gold);
+            border-radius: 4px;
+            margin-top: 10px;
+        }
+
+        /* --- CHÂN TRANG (FOOTER) --- */
+        footer {
+            background-color: var(--dark-red);
+            color: var(--light-gold);
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 3px solid var(--accent-gold);
+        }
+
+        footer p {
+            max-width: 700px;
+            margin: 0 auto 10px;
+            font-size: 0.95rem;
+        }
+
+        footer .sub-note {
+            font-size: 0.85rem;
+            color: #d6c3a5;
+        }
+
+        /* --- RESPONSIVE CHO ĐIỆN THOẠI --- */
+        @media (max-width: 900px) {
+            .bio-grid {
+                grid-template-columns: 1fr;
+            }
+            .portrait-box {
+                height: 300px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .menu-toggle {
+                display: block;
+            }
+
+            nav {
+                display: none;
+                width: 100%;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                background-color: var(--dark-red);
+                border-bottom: 2px solid var(--accent-gold);
+            }
+
+            nav.open {
+                display: block;
+            }
+
+            nav ul {
+                flex-direction: column;
+                padding: 15px 20px;
+                gap: 12px;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero blockquote {
+                font-size: 1.15rem;
+                padding: 15px;
+            }
+
+            .bio-highlights {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- THANH ĐIỀU HƯỚNG (Đã sắp xếp theo thứ tự mới) -->
+    <header>
+        <div class="nav-container">
+            <a href="#trang-chu" class="brand">
+                <span class="star">&#9733;</span> CHỦ TỊCH HỒ CHÍ MINH
+            </a>
+            <button class="menu-toggle" onclick="toggleMenu()" aria-label="Mở menu">&#9776;</button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#trang-chu" class="active">TRANG CHỦ</a></li>
+                    <li><a href="#tieu-su">TIỂU SỬ CỦA NGƯỜI</a></li>
+                    <li><a href="#theo-chan-bac">THEO CHÂN BÁC</a></li>
+                    <li><a href="#nho-loi-di-chuc">NHỚ LỜI DI CHÚC</a></li>
+                    <li><a href="#su-nghiep-sang-tac">SỰ NGHIỆP SÁNG TÁC</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 1. TRANG CHỦ -->
+    <section id="trang-chu" class="hero">
+        <div class="container">
+            <div class="hero-badge">Anh hùng giải phóng dân tộc • Danh nhân văn hóa thế giới</div>
+            <h1>CHỦ TỊCH HỒ CHÍ MINH</h1>
+            <div class="years">1890 – 1969</div>
+            <blockquote>
+                “Không có gì quý hơn độc lập, tự do.”
+            </blockquote>
+            <!-- Khu vực nút bấm điều hướng nhanh đầy đủ 4 phần -->
+            <div class="hero-buttons">
+                <a href="#tieu-su" class="btn-primary">Tìm hiểu tiểu sử</a>
+                <a href="#theo-chan-bac" class="btn-outline">Theo chân Bác</a>
+                <a href="#nho-loi-di-chuc" class="btn-outline">Nhớ lời Di chúc</a>
+                <a href="#su-nghiep-sang-tac" class="btn-outline">Sự nghiệp sáng tác</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. TIỂU SỬ CỦA NGƯỜI (Đưa lên đầu phần nội dung) -->
+    <section id="tieu-su">
+        <div class="container">
+            <div class="section-header">
+                <h2>Tiểu Sử Của Người</h2>
+                <div class="divider"></div>
+                <p>Tóm tắt cuộc đời giản dị mà vĩ đại của Chủ tịch Hồ Chí Minh – vị lãnh tụ kính yêu của dân tộc Việt Nam.</p>
+            </div>
+
+            <div class="bio-grid">
+                <div class="bio-card">
+                    <div class="portrait-box">
+                        <!-- Thay thế bằng <img src="chan-dung-bac-ho.jpg" alt="Chân dung Chủ tịch Hồ Chí Minh"> -->
+                        <strong>[Khung ảnh chân dung Bác Hồ]</strong>
+                        <span style="font-size: 0.85rem; margin-top: 8px;">Chèn file ảnh chân dung của Người tại đây</span>
+                    </div>
+                    <ul class="bio-info-list">
+                        <li><strong>Tên khai sinh:</strong> Nguyễn Sinh Cung</li>
+                        <li><strong>Tên thời trẻ:</strong> Nguyễn Tất Thành</li>
+                        <li><strong>Hoạt động CM:</strong> Nguyễn Ái Quốc</li>
+                        <li><strong>Ngày sinh:</strong> 19/05/1890</li>
+                        <li><strong>Quê quán:</strong> Kim Liên, Nam Đàn, Nghệ An</li>
+                        <li><strong>Ngày mất:</strong> 02/09/1969 (tại Hà Nội)</li>
+                    </ul>
+                </div>
+
+                <div class="bio-content">
+                    <h3>Người con ưu tú của dân tộc Việt Nam</h3>
+                    <p>
+                        Chủ tịch Hồ Chí Minh sinh ngày 19 tháng 5 năm 1890 trong một gia đình nhà nho yêu nước tại làng Hoàng Trù, xã Chung Cự (nay thuộc xã Kim Liên), huyện Nam Đàn, tỉnh Nghệ An. Thân phụ của Người là cụ Phó bảng Nguyễn Sinh Sắc, thân mẫu là cụ Hoàng Thị Loan.
+                    </p>
+                    <p>
+                        Lớn lên trên mảnh đất giàu truyền thống hiếu học và quật cường, sớm thấu hiểu nỗi đau mất nước của đồng bào, Người đã dành trọn 79 mùa xuân của cuộc đời mình cho sự nghiệp đấu tranh giải phóng dân tộc, thống nhất đất nước và vì hòa bình, tiến bộ của nhân loại.
+                    </p>
+                    <p>
+                        Không chỉ là một nhà chiến lược thiên tài, một nhà tổ chức vĩ đại, Chủ tịch Hồ Chí Minh còn là tấm gương sáng ngời về đạo đức cách mạng: <em>“Cần, Kiệm, Liêm, Chính, Chí công vô tư”</em>, lối sống thanh bạch, gần gũi với nhân dân và tình thương yêu bao la đối với mọi kiếp người. Năm 1987, tổ chức UNESCO đã tôn vinh Người là <strong>“Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam”</strong>.
+                    </p>
+
+                    <div class="bio-highlights">
+                        <div class="highlight-box">
+                            <strong>30 Năm</strong>
+                            <span>Bôn ba tìm đường cứu nước qua 4 châu lục (1911–1941)</span>
+                        </div>
+                        <div class="highlight-box">
+                            <strong>24 Năm</strong>
+                            <span>Đảm nhiệm cương vị Chủ tịch nước (1945–1969)</span>
+                        </div>
+                        <div class="highlight-box">
+                            <strong>Di Sản</strong>
+                            <span>Tư tưởng, đạo đức và phong cách Hồ Chí Minh</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. THEO CHÂN BÁC (Tiếp theo phần tiểu sử) -->
+    <section id="theo-chan-bac" class="section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2>Theo Chân Bác</h2>
+                <div class="divider"></div>
+                <p>Hành trình bôn ba tìm đường cứu nước và chèo lái con thuyền cách mạng Việt Nam qua các giai đoạn lịch sử.</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="timeline-period">1890 – 1911</span>
+                    <h3>Thời niên thiếu và chí hướng cứu nước</h3>
+                    <p>Sinh ra tại quê hương Nghệ An giàu truyền thống yêu nước, chứng kiến cảnh nước mất nhà tan và sự bế tắc của các phong trào yêu nước đương thời, người thanh niên Nguyễn Tất Thành quyết tâm ra đi tìm con đường mới để giải phóng dân tộc. Ngày 05/6/1911, Người rời Bến cảng Nhà Rồng trên con tàu Amiral Latouche-Tréville.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-period">1911 – 1920</span>
+                    <h3>Hành trình qua các châu lục và đến với Chủ nghĩa Mác – Lênin</h3>
+                    <p>Người đi qua nhiều nước ở châu Á, châu Âu, châu Phi, châu Mỹ, làm nhiều nghề để kiếm sống và khảo sát thực tiễn. Năm 1919, với tên gọi Nguyễn Ái Quốc, Người gửi <em>Bản yêu sách của nhân dân An Nam</em> tới Hội nghị Versailles. Tháng 7/1920, Người đọc <em>Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa</em> của V.I. Lênin, tìm thấy con đường cứu nước đúng đắn: con đường cách mạng vô sản.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-period">1921 – 1930</span>
+                    <h3>Chuẩn bị về tư tưởng, tổ chức và thành lập Đảng</h3>
+                    <p>Người tích cực hoạt động báo chí tại Pháp, Liên Xô, Trung Quốc; sáng lập Hội Việt Nam Cách mạng Thanh niên (1925), mở các lớp huấn luyện cán bộ tại Quảng Châu. Đầu năm 1930 (từ 06/01 đến 07/02/1930), Người chủ trì Hội nghị hợp nhất các tổ chức cộng sản tại Hương Cảng (Trung Quốc), thành lập Đảng Cộng sản Việt Nam.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-period">1930 – 1945</span>
+                    <h3>Trở về Tổ quốc và lãnh đạo Cách mạng Tháng Tám thành công</h3>
+                    <p>Sau nhiều năm hoạt động quốc tế và vượt qua thử thách khắc nghiệt, ngày 28/01/1941, Người trở về Tổ quốc tại Pác Bó (Cao Bằng), trực tiếp lãnh đạo phong trào cách mạng, thành lập Mặt trận Việt Minh. Tháng 8/1945, Người cùng Trung ương Đảng lãnh đạo toàn dân Tổng khởi nghĩa giành chính quyền thắng lợi. Ngày 02/9/1945, Người đọc Tuyên ngôn Độc lập khai sinh nước Việt Nam Dân chủ Cộng hòa.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-period">1945 – 1969</span>
+                    <h3>Lãnh đạo hai cuộc kháng chiến vĩ đại và xây dựng đất nước</h3>
+                    <p>Trên cương vị Chủ tịch nước, Người lãnh đạo nhân dân vượt qua tình thế “ngàn cân treo sợi tóc”, làm nên chiến thắng Điện Biên Phủ “lừng lẫy năm châu, chấn động địa cầu” (1954), sau đó tiếp tục lãnh đạo công cuộc xây dựng chủ nghĩa xã hội ở miền Bắc và đấu tranh giải phóng miền Nam, thống nhất đất nước.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. NHỚ LỜI DI CHÚC: BÚT TÍCH & HÌNH ẢNH VỀ BÁC -->
+    <section id="nho-loi-di-chuc">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nhớ Lời Di Chúc</h2>
+                <div class="divider"></div>
+                <p>Những dòng bút tích thiêng liêng và hình ảnh tư liệu lịch sử khắc họa trọn đời vì nước, vì dân của Người.</p>
+            </div>
+
+            <div class="testament-box">
+                <h3>Trích Di Chúc Của Chủ Tịch Hồ Chí Minh (1965 – 1969)</h3>
+                <p class="testament-quote">
+                    “Cuộc chống Mỹ, cứu nước của nhân dân ta dù phải kinh qua gian khổ, hy sinh nhiều hơn nữa, song nhất định thắng lợi hoàn toàn. Đó là một điều chắc chắn... Điều mong muốn cuối cùng của tôi là: Toàn Đảng, toàn dân ta đoàn kết phấn đấu, xây dựng một nước Việt Nam hòa bình, thống nhất, độc lập, dân chủ và giàu mạnh, và góp phần xứng đáng vào sự nghiệp cách mạng thế giới.”
+                </p>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Thẻ ảnh 1 -->
+                <div class="gallery-card" onclick="openModal('Bút tích bản Di chúc lịch sử (1965 - 1969)', 'Bản Di chúc được Bác Hồ khởi thảo từ tháng 5/1965 và chỉnh sửa, bổ sung vào các dịp tháng 5 hàng năm cho đến năm 1969. Từng dòng chữ viết tay mộc mạc trên mặt sau những tờ tin tham khảo cũ thể hiện tầm nhìn chiến lược, tình cảm bao la dành cho Đảng, cho nhân dân và thế hệ trẻ.')">
+                    <div class="gallery-img-placeholder">
+                        <!-- Thay thế dòng dưới bằng thẻ <img src="duong-dan-anh-but-tich.jpg" alt="Bút tích Di chúc"> -->
+                        <strong>[Khung chèn ảnh: Bút tích Di chúc]</strong>
+                        <span>Bản thảo viết tay của Bác Hồ năm 1969</span>
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Bút tích Di chúc của Bác</h4>
+                        <p>Những dòng viết tay tâm huyết để lại cho toàn Đảng, toàn dân trước lúc đi xa.</p>
+                    </div>
+                </div>
+
+                <!-- Thẻ ảnh 2 (Đã gắn ảnh Quảng trường Ba Đình) -->
+                <div class="gallery-card" onclick="openModal('Bác Hồ đọc Tuyên ngôn Độc lập (02/9/1945)', 'Tại Quảng trường Ba Đình lịch sử ngày 02/9/1945, Chủ tịch Hồ Chí Minh thay mặt Chính phủ Lâm thời đọc bản Tuyên ngôn Độc lập, khai sinh ra nước Việt Nam Dân chủ Cộng hòa, mở ra kỷ nguyên độc lập, tự do cho dân tộc.')">
+                    <div class="gallery-img-placeholder" style="padding: 0;">
+                        <img src="https://fileth.hcm.shieldix.app/UploadImages/thtrandanhlam/12264_tuyen-ngon-doc-lap.jpg?w=800" alt="Bác Hồ đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình" style="object-position: top center;">
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Tuyên ngôn Độc lập 1945</h4>
+                        <p>Giây phút thiêng liêng khai sinh nước Việt Nam Dân chủ Cộng hòa.</p>
+                    </div>
+                </div>
+
+                <!-- Thẻ ảnh 3 -->
+                <div class="gallery-card" onclick="openModal('Bác Hồ làm việc tại Chiến khu Việt Bắc', 'Trong những năm tháng kháng chiến chống thực dân Pháp gian khổ, hình ảnh Bác Hồ bên chiếc máy chữ, dưới mái lán đơn sơ giữa núi rừng Việt Bắc đã trở thành biểu tượng của ý chí kiên cường và phong cách sống giản dị.')">
+                    <div class="gallery-img-placeholder">
+                        <!-- <img src="duong-dan-anh-viet-bac.jpg" alt="Bác Hồ ở Việt Bắc"> -->
+                        <strong>[Khung chèn ảnh: Chiến khu Việt Bắc]</strong>
+                        <span>Bác làm việc bên máy chữ</span>
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Giữa núi rừng Việt Bắc</h4>
+                        <p>Phong thái ung dung, giản dị trong những năm kháng chiến trường kỳ.</p>
+                    </div>
+                </div>
+
+                <!-- Thẻ ảnh 4 -->
+                <div class="gallery-card" onclick="openModal('Bác Hồ với thiếu niên, nhi đồng', 'Sinh thời, Bác Hồ luôn dành tình yêu thương đặc biệt cho các cháu thiếu nhi. Bức thư gửi học sinh nhân ngày khai trường đầu tiên (9/1945) và 5 điều Bác Hồ dạy mãi là kim chỉ nam cho các thế hệ măng non Việt Nam.')">
+                    <div class="gallery-img-placeholder">
+                        <!-- <img src="duong-dan-anh-thieu-nhi.jpg" alt="Bác Hồ với thiếu nhi"> -->
+                        <strong>[Khung chèn ảnh: Bác với thiếu nhi]</strong>
+                        <span>Tình yêu thương bao la dành cho thế hệ trẻ</span>
+                    </div>
+                    <div class="gallery-caption">
+                        <h4>Bác Hồ với thiếu nhi</h4>
+                        <p>“Non sông Việt Nam có trở nên tươi đẹp hay không... chính là nhờ một phần lớn ở công học tập của các em.”</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SỰ NGHIỆP SÁNG TÁC (Cuối cùng) -->
+    <section id="su-nghiep-sang-tac" class="section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2>Sự Nghiệp Sáng Tác</h2>
+                <div class="divider"></div>
+                <p>Những tác phẩm văn học, chính luận và thơ ca bất hủ kết tinh trí tuệ, bản lĩnh và tâm hồn của Người.</p>
+            </div>
+
+            <div class="works-grid">
+                <!-- Tác phẩm 1 -->
+                <div class="work-card">
+                    <div>
+                        <div class="work-meta">Văn chính luận • Năm 1925</div>
+                        <h3>Bản Án Chế Độ Thực Dân Pháp</h3>
+                        <p>Tác phẩm viết bằng tiếng Pháp xuất bản tại Paris, vạch trần tội ác tàn bạo của chủ nghĩa thực dân đối với nhân dân các nước thuộc địa, thức tỉnh tinh thần đấu tranh của các dân tộc bị áp bức.</p>
+                    </div>
+                    <button class="btn-read" onclick="openModal('Bản án chế độ thực dân Pháp (1925)', 'Tác phẩm gồm 12 chương và phần phụ lục, sử dụng những tư liệu xác thực, giọng văn châm biếm sắc bén để tố cáo chính sách thuế khóa, bóc lột sức lao động, đầu độc bằng rượu cồn và thuốc phiện của thực dân Pháp tại Đông Dương và nhiều thuộc địa khác.')">Xem giới thiệu chi tiết</button>
+                </div>
+
+                <!-- Tác phẩm 2 -->
+                <div class="work-card">
+                    <div>
+                        <div class="work-meta">Lý luận cách mạng • Năm 1927</div>
+                        <h3>Đường Kách Mệnh</h3>
+                        <p>Tập hợp các bài giảng của Nguyễn Ái Quốc tại các lớp huấn luyện cán bộ ở Quảng Châu (Trung Quốc), đặt nền móng lý luận và phương pháp cách mạng cho Đảng Cộng sản Việt Nam.</p>
+                    </div>
+                    <button class="btn-read" onclick="openModal('Đường Kách mệnh (1927)', 'Trích nội dung mở đầu về tư cách một người cách mệnh:\n\n“Tự mình phải:\nCần kiệm.\nHòa mà không tư.\nCả quyết sửa lỗi mình.\nCẩn thận mà không nhút nhát.\nHay hỏi.\nNhẫn nại (chịu khó).\nHay nghiên cứu, xem xét.\nVị công vong tư.\nKhông hiếu danh, không kiêu ngạo.\nNói thì phải làm.\nGiữ chủ nghĩa cho vững.\nHy sinh.\nÍt lòng tham muốn về vật chất.\nBí mật.”')">Đọc trích đoạn tiêu biểu</button>
+                </div>
+
+                <!-- Tác phẩm 3 -->
+                <div class="work-card">
+                    <div>
+                        <div class="work-meta">Tập thơ chữ Hán • 1942 – 1943</div>
+                        <h3>Nhật Ký Trong Tù</h3>
+                        <p>Gồm 133 bài thơ chữ Hán sáng tác trong thời gian Bác bị chính quyền Tưởng Giới Thạch giam giữ tại Quảng Tây (Trung Quốc), tỏa sáng tinh thần lạc quan và ý chí thép.</p>
+                    </div>
+                    <button class="btn-read" onclick="openModal('Nhật ký trong tù – Bài thơ: Ngắm trăng (Vọng nguyệt)', 'Phiên âm:\nNgục trung vô tửu diệc vô hoa,\nĐối thử lương tiêu nại nhược hà?\nNhân hướng song tiền khán minh nguyệt,\nNguyệt tòng song khích khán thi gia.\n\nDịch thơ (Nam Trân):\nTrong tù không rượu cũng không hoa,\nCảnh đẹp đêm nay, khó hững hờ!\nNgười ngắm trăng soi ngoài cửa sổ,\nTrăng nhòm khe cửa ngắm nhà thơ.')">Đọc bài thơ trích dẫn</button>
+                </div>
+
+                <!-- Tác phẩm 4 -->
+                <div class="work-card">
+                    <div>
+                        <div class="work-meta">Văn kiện lịch sử • 02/9/1945</div>
+                        <h3>Tuyên Ngôn Độc Lập</h3>
+                        <p>Bản anh hùng ca lập quốc bất hủ, khẳng định quyền bình đẳng, quyền tự do và nền độc lập thiêng liêng bất khả xâm phạm của dân tộc Việt Nam trước toàn thế giới.</p>
+                    </div>
+                    <button class="btn-read" onclick="openModal('Tuyên ngôn Độc lập (02/9/1945)', 'Trích đoạn kết:\n\n“Nước Việt Nam có quyền hưởng tự do và độc lập, và sự thật đã thành một nước tự do độc lập. Toàn thể dân tộc Việt Nam quyết đem tất cả tinh thần và lực lượng, tính mạng và của cải để giữ vững quyền tự do, độc lập ấy.”')">Đọc trích đoạn tiêu biểu</button>
+                </div>
+
+                <!-- Tác phẩm 5 -->
+                <div class="work-card">
+                    <div>
+                        <div class="work-meta">Hịch cứu nước • 19/12/1946</div>
+                        <h3>Lời Kêu Gọi Toàn Quốc Kháng Chiến</h3>
+                        <p>Lời hiệu triệu sục sôi khí thế quật cường của cả dân tộc khi thực dân Pháp dã tâm xâm lược nước ta lần nữa: “Chúng ta thà hy sinh tất cả, chứ nhất định không chịu mất nước...”</p>
+                    </div>
+                    <button class="btn-read" onclick="openModal('Lời kêu gọi Toàn quốc kháng chiến (19/12/1946)', '“Hỡi đồng bào toàn quốc!\nChúng ta muốn hòa bình, chúng ta phải nhân nhượng. Nhưng chúng ta càng nhân nhượng, thực dân Pháp càng lấn tới, vì chúng quyết tâm cướp nước ta lần nữa!\nKhông! Chúng ta thà hy sinh tất cả, chứ nhất định không chịu mất nước, nhất định không chịu làm nô lệ.\nHỡi đồng bào! Chúng ta phải đứng lên!\nBất kỳ đàn ông, đàn bà, bất kỳ người già, người trẻ, không chia tôn giáo, đảng phái, dân tộc. Hễ là người Việt Nam thì phải đứng lên đánh thực dân Pháp để cứu Tổ quốc.”')">Đọc trích đoạn tiêu biểu</button>
+                </div>
+
+                <!-- Tác phẩm 6 -->
+                <div class="work-card">
+                    <div>
+                        <div class="work-meta">Báo chí & Tiểu phẩm • 1919 – 1969</div>
+                        <h3>Hàng Nghìn Bài Báo & Truyện Ký</h3>
+                        <p>Với hơn 170 bút danh khác nhau (Nguyễn Ái Quốc, C.B, T.L, Chiến Sĩ...), Người đã viết hàng nghìn bài báo sắc sảo giáo dục đạo đức cách mạng và cổ vũ phong trào thi đua yêu nước.</p>
+                    </div>
+                    <button class="btn-read" onclick="openModal('Sự nghiệp báo chí của Chủ tịch Hồ Chí Minh', 'Chủ tịch Hồ Chí Minh là người sáng lập nền báo chí cách mạng Việt Nam với tờ báo Thanh Niên (số đầu tiên ra ngày 21/6/1925). Văn phong báo chí của Bác luôn ngắn gọn, mộc mạc, dễ hiểu, thiết thực theo phương châm: “Viết cho ai xem? Viết để làm gì? Viết thế nào cho phổ thông, dễ hiểu, ngắn gọn, dễ đọc?”.')">Xem giới thiệu chi tiết</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CỬA SỔ XEM CHI TIẾT (MODAL) -->
+    <div id="detailModal" class="modal" onclick="closeModalOutside(event)">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeModal()">&times;</button>
+            <h3 id="modalTitle">Tiêu đề</h3>
+            <div id="modalBody" class="modal-body">Nội dung</div>
+        </div>
+    </div>
+
+    <!-- CHÂN TRANG -->
+    <footer>
+        <p><strong>“Chủ tịch Hồ Chí Minh vĩ đại sống mãi trong sự nghiệp của chúng ta!”</strong></p>
+        <p class="sub-note">Trang thông tin tư liệu tìm hiểu về cuộc đời, tư tưởng và sự nghiệp cách mạng của Bác Hồ.</p>
+    </footer>
+
+    <!-- JAVASCRIPT XỬ LÝ TƯƠNG TÁC -->
+    <script>
+        // Bật/tắt menu trên điện thoại
+        function toggleMenu() {
+            const nav = document.getElementById('mainNav');
+            nav.classList.toggle('open');
+        }
+
+        // Đóng menu khi bấm vào mục điều hướng trên mobile
+        document.querySelectorAll('#mainNav a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mainNav').classList.remove('open');
+            });
+        });
+
+        // Đánh dấu mục menu đang xem khi cuộn trang
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('#mainNav a');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 120;
+                if (pageYOffset >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Mở/đóng hộp thoại đọc trích đoạn & xem chi tiết tư liệu
+        function openModal(title, content) {
+            document.getElementById('modalTitle').innerText = title;
+            document.getElementById('modalBody').innerText = content;
+            document.getElementById('detailModal').style.display = 'flex';
+        }
+
+        function closeModal() {
+            document.getElementById('detailModal').style.display = 'none';
+        }
+
+        function closeModalOutside(event) {
+            if (event.target === document.getElementById('detailModal')) {
+                closeModal();
+            }
+        }
+    </script>
+</body>
+</html>
